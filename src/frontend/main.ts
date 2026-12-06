@@ -2,6 +2,7 @@
 import { activateServiceWorkerCheck } from '@robert.tools/atom-sw-status';
 // import { activateServiceWorkerCheck } from './components/atoms/status-sw/status-sw.atom';
 import './_shared/index.css';
+import { setupSearch } from './components/molecules/search/search.molecule';
 
 // const PROD = process.env.NODE_ENV === 'production';
 // const VITE_ENABLE_SW = process.env.VITE_ENABLE_SW === 'true';
@@ -24,3 +25,7 @@ const initializeServiceWorker = async () => {
 };
 
 void initializeServiceWorker();
+
+(() => {
+    setupSearch();
+})();

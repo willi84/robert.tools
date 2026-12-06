@@ -33,3 +33,72 @@ menu:
     {% endfor %}
 </div>
 
+<section search-context>
+    <div class="row g-3 align-items-center mb-3">
+        <div class="col-12">
+            {{
+                component("search", {
+                    label: "Libraries durchsuchen",
+                    class: "portfolio-input",
+                    placeholder: "grep: Name, Version, Beschreibung …"
+                })
+            }}
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Version</th>
+                    <th>Last update</th>
+                    <th>Description</th>
+                    <th>Repository</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for pkg in npm %}
+                    <tr
+                        data-search-item
+                        data-search="{{ pkg | getSearchValue('') }}">
+                        <td data-search-mark>
+                            <a href="https://www.npmjs.com/package/{{ pkg.name }}">
+                                {{ pkg.name }}
+                            </a>
+                        </td>
+                        <td data-search-mark>
+                            <span class="badge bg-primary">
+                                {{ pkg.version }}
+                            </span>
+                        </td>
+                        <td class="text-nowrap" data-search-mark>
+                            {{ pkg.lastUpdate | truncate(10, true, "") }}
+                        </td>
+                        <td data-search-mark>
+                            {{ pkg.description }}
+                        </td>
+                        <td>
+                            {% if pkg.repository %}
+                                <a
+                                    href="{{ pkg.repository }}"
+                                    target="_blank"
+                                    rel="noopener">
+                                    GitHub
+                                </a>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% else %}
+                    <tr>
+                        <td colspan="5">No packages found.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <p class="portfolio-empty" data-search-empty>
+        Keine passenden Libraries gefunden.
+    </p>
+</section>
