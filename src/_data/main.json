@@ -11,7 +11,7 @@
     "links": [
         {
             "text": "Github",
-            "url": "https://github.com/willi84/",
+            "url": "https://github.com/robert-tools",
             "target": "_blank",
             "css_modifier": "btn-disabled",
             "image_before": "github.svg",
@@ -19,10 +19,10 @@
             "type": "button"
         },
         {
-            "text": "LinkedIn",
-            "url": "https://de.linkedin.com/in/robertwillemelis",
+            "text": "NPM",
+            "url": "https://www.npmjs.com/search?q=%40robert.tools",
             "target": "_blank",
-            "image_before": "linkedin.svg",
+            "image_before": "npm.svg",
             "size": [20,20],
             "type": "button"
         }

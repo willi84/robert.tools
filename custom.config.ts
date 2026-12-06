@@ -22,11 +22,11 @@ const hostnameDev = 'localhost';
 const portVite = 3000;
 const hostVite = `http://${hostnameDev}:${portVite}`;
 
-const projectSlug = 'XXX-XXX';
+const projectSlug = 'robert-tools';
 const logo = 'logo.svg';
 const menuIcon = 'burger.svg';
-const projectName = 'XXX-XXX';
-const configId = 'eleventynunjuckstemplate';
+const projectName = 'robert-tools';
+const configId = 'roberttools';
 
 // source → dist pairs (authoring format)
 const staticAssetsAuthoring: Array<{ src: string; dist: string }> = [

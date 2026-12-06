@@ -19,7 +19,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/willi84/XXX-XXX.git"
+    "url": "git+https://github.com/willi84/robert-tools.git"
   },
   "keywords": [
     "website",
@@ -29,9 +29,9 @@
   "author": "Robert Willemelis",
   "license": "SEE LICENSE in LICENSE.md",
   "bugs": {
-    "url": "https://github.com/willi84/XXX-XXX/issues"
+    "url": "https://github.com/willi84/robert-tools/issues"
   },
-  "homepage": "https://github.com/willi84/XXX-XXX#readme",
+  "homepage": "https://github.com/willi84/robert-tools#readme",
   "devDependencies": {
     "@11ty/eleventy": "^1.0.0",
     "@robert.tools/cmd": "^1.0.0",
