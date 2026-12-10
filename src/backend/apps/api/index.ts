@@ -2,6 +2,7 @@ import { FS } from '@robert.tools/fs';
 import { LOG } from '@robert.tools/log';
 
 import { command } from '@robert.tools/cmd';
+import { getFigmaIcons } from '../figma';
 
 interface NpmPackage {
     name: string;
@@ -26,24 +27,22 @@ const getPackages = () => {
         objects: { package: NpmPackage }[];
         total: number;
     };
-    // console.log(response);
+    // TODO: check link
     return data.objects.map(({ package: pkg }) => ({
         name: pkg.name,
         version: pkg.version,
         lastUpdate: pkg.date,
-        repository: pkg.links.repository?.replace('git+', '') ?? '',
+        github:
+            pkg.links.repository
+                ?.replace('git+', '')
+                .replace('willi84', 'robert-tools') ?? '',
+        npm: pkg.links.npm,
         description: pkg.description,
     }));
-
-    // return data.objects.map(({ package: pkg }) => ({
-    //     name: pkg.name,
-    //     version: pkg.version,
-    //     lastUpdate: pkg.date,
-    //     repository: pkg.links.repository ?? '',
-    //     description: pkg.description,
-    // }));
 };
 const data = getPackages();
 
 FS.writeFile('src/_data/npm.json', JSON.stringify(data));
 LOG.INFO('💰 JSON file written successfully.');
+
+getFigmaIcons();

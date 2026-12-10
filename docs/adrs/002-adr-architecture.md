@@ -1,7 +1,7 @@
 ---
 id: ADR-001
 version: 1.0.0
-title: Overview of all ADRs
+title: Architecture
 status: accepted
 date: 2026-11-30
 authors:

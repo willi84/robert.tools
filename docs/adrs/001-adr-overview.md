@@ -43,8 +43,11 @@ overview of the decisions made and the context behind them.
 
 | Heading | Description | Requirement |
 | --------- | ------------- | --------------------------------------------- |
-| 📜 Context | background of the decision. | required |
-| 🗃️ References | Lists related documents and resources. | optional |
-| 🤝 Decisions | specific decision and its implications. | required |
-| 🔮 Future Considerations | Notes any potential future changes. | optional |
-| 🔗 Links | Provides relevant links related to the ADR. | optional |
+| 📜 Context | background of the decision | required |
+| 🗃️ References | Lists related documents and resources | optional |
+| 🤝 Decisions | specific decision and its implications | required |
+| 📋 Reasoning | reasoning behind the decision | optional |
+| ⚠️ Risks | potential risks and drawbacks of the decision | optional |
+| 🔎 similar approaches | similar approaches/alternatives | optional |
+| 🔮 Future Considerations | Notes any potential future changes | optional |
+| 🔗 Links | Provides relevant links related to the ADR | optional |

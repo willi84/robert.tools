@@ -15,8 +15,14 @@ import prettyDate from '@robert.tools/eleventy-filter-pretty-date';
 import filterByProp from '@robert.tools/eleventy-filter-by-prop';
 import addAttribute from '@robert.tools/eleventy-filter-add-attribute';
 
+// TODO: extract into lib
+const replace = (input: string, key: string, replacement: string) => {
+    return input.replace(new RegExp(key.replace(/\./g, '\\.')), replacement);
+};
+
 // other filters (please define under ./<filter-name>/<filter-name>.ts)
 export const FILTERS: { [key: string]: Function } = {
+    replace,
     safeParam,
     safeParamIf,
     svg,

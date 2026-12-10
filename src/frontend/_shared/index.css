@@ -14,3 +14,9 @@ button {
 .svg--secondary path{
   fill: var(--color-svg-secondary);
 }
+
+/** TODO: extract to search component **/
+.all_icons [data-search-item].d-none {
+  display: inline !important;
+  opacity: 0.3;
+}
