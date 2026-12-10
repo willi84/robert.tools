@@ -5,7 +5,7 @@ import { LOG } from '@robert.tools/log';
 const FILE_KEY = '7KLZ1SwTvaTxqttrLKnZXu';
 const PAGE = 'icons_robert.tools';
 const PREFIX = 'ICON_';
-const OUTPUT = './public';
+const OUTPUT = 'public';
 const BASE = 'https://api.figma.com/v1';
 
 const IS_DEV = process.env.NODE_ENV !== 'production';
@@ -73,6 +73,9 @@ export const run = (): void => {
     const { images } = JSON.parse(
         request(`${BASE}/images/${FILE_KEY}?ids=${ids}&format=svg`)
     );
+    if (!FS.exists(OUTPUT)) {
+        FS.createFolder(OUTPUT);
+    }
 
     for (const icon of icons) {
         const url = images[icon.id];

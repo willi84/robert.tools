@@ -32,7 +32,7 @@ const configId = 'roberttools';
 const staticAssetsAuthoring: Array<{ src: string; dist: string }> = [
     { src: './src/stations', dist: 'stations' },
     { src: './src/frontend/assets/', dist: 'assets' },
-    { src: './public/', dist: 'public' },
+    { src: 'public/', dist: 'public' },
     {
         src: './src/frontend/manifest.webmanifest',
         dist: 'manifest.webmanifest',
